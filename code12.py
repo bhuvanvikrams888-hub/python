@@ -1,0 +1,6 @@
+L1=(5,3,7,2,0,2,5)
+print(max)
+print(min)
+print(lin)
+print(tuple)
+print(sortof)
